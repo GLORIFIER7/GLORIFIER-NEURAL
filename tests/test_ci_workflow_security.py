@@ -188,10 +188,10 @@ def test_codeql_actions_use_the_verified_release_pin():
     lockfile = _read(WORKFLOWS / "actions.lock")
 
     assert workflow.count(
-        "github/codeql-action/init@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3"
+        "github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5"
     ) == 1
     assert workflow.count(
-        "github/codeql-action/analyze@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3"
+        "github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5"
     ) == 1
-    assert "'github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066'" in lockfile
-    assert "'github/codeql-action@v4.39.3'" in lockfile
+    assert "'github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934'" in lockfile
+    assert "'github/codeql-action@v4.39.5'" in lockfile
