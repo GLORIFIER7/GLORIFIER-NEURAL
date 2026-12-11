@@ -53,8 +53,7 @@ workflows:
     '.github/workflows/octopus-deploy.yml':
         - 'octopusdeploy/await-task-action@2d45f7571a355fbb73e0150893d06840bbef870e'
         - 'octopusdeploy/await-task-action@v4.0.7'
-        - 'octopusdeploy/create-release-action@8c532ccb330c3964ea8729c35e4e232c46d1f77f'
-        - 'octopusdeploy/create-release-action@v4.2.7'
+        - 'octopusdeploy/create-release-action@a2ba5ed9a6b641a537ab3f3ff83a82f38a6088d5'
         - 'octopusdeploy/deploy-release-action@18537a27317fbfabc10609a34e8452184da68dd0'
         - 'octopusdeploy/deploy-release-action@v4.2.8'
         - 'octopusdeploy/login@b6156b03b4b892ffc8e9c57d098e9fe1866dcdb3'
@@ -133,14 +132,9 @@ dependencies:
         commit: 'sha1-2d45f7571a355fbb73e0150893d06840bbef870e'
         owner_id: 1287123
         repo_id: 568285816
-    'octopusdeploy/create-release-action@8c532ccb330c3964ea8729c35e4e232c46d1f77f':
-        ref: 'v4.2.7'
-        commit: 'sha1-8c532ccb330c3964ea8729c35e4e232c46d1f77f'
-        owner_id: 1287123
-        repo_id: 350678024
-    'octopusdeploy/create-release-action@v4.2.7':
-        ref: 'v4.2.7'
-        commit: 'sha1-8c532ccb330c3964ea8729c35e4e232c46d1f77f'
+    'octopusdeploy/create-release-action@a2ba5ed9a6b641a537ab3f3ff83a82f38a6088d5':
+        ref: 'v4.2.8'
+        commit: 'sha1-a2ba5ed9a6b641a537ab3f3ff83a82f38a6088d5'
         owner_id: 1287123
         repo_id: 350678024
     'octopusdeploy/deploy-release-action@18537a27317fbfabc10609a34e8452184da68dd0':
